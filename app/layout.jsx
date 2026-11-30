@@ -4,6 +4,8 @@ import { Inter } from "next/font/google";
 const inter = Inter({ subsets: ["latin"], display: "swap" });
 
 export const metadata = {
+  alternates: { canonical: "/" },
+  metadataBase: new URL("https://annika-portfolio.vercel.app"),
   verification: { google: "googleae408a17cd9fd496.html" },
   title: "Annika Akter — Frontend Developer",
   description:
