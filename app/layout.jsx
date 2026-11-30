@@ -6,7 +6,6 @@ const inter = Inter({ subsets: ["latin"], display: "swap" });
 export const metadata = {
   alternates: { canonical: "/" },
   metadataBase: new URL("https://annika-portfolio.vercel.app"),
-  verification: { google: "googleae408a17cd9fd496.html" },
   title: "Annika Akter — Frontend Developer",
   description:
     "Personal portfolio of Annika Akter, a Frontend Developer crafting performant, modern web applications with React and Next.js.",
